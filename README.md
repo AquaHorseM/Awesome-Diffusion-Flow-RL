@@ -981,6 +981,7 @@ Theoretical perspectives on diffusion and flow policies, reward fine-tuning, and
 
 - [Awesome Diffusion Model in RL](https://github.com/opendilab/awesome-diffusion-model-in-rl) — A broader collection of diffusion policies, planning, and modeling in RL.
 - [Awesome Diffusion-RL](https://github.com/YuanaHao/Awesome-Diffusion-RL) — A complementary index of diffusion and flow reward optimization.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Robotics resource index with diffusion-policy references, simulation tools, robot-learning datasets, and benchmarks.
 
 ## Citation
 
