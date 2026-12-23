@@ -350,6 +350,11 @@ Guide a fixed generator with values, resampling, or a learned controller. A stee
 
 <a id="guidance-selection-and-learned-steering"></a>
 
+<a id="paper-arxiv-2501-19252"></a>
+
+- **[DLBS — Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search](https://arxiv.org/abs/2501.19252)** (2025; NeurIPS 2025) · [Code](https://github.com/shim0114/T2V-Diffusion-Search) · [Project](https://sites.google.com/view/t2v-dlbs) · ![Subdomain: Images & Video](https://img.shields.io/badge/Subdomain-Images%20%26%20Video-dce8f3.svg?style=flat&labelColor=e8ecef)<br>
+  Runs beam search over diffusion latents with a lookahead reward estimate, steering video generation toward calibrated rewards while the generator stays fixed.
+
 <a id="paper-arxiv-2501-06848"></a>
 
 - **[Feynman–Kac steering — A General Framework for Inference-time Scaling and Steering of Diffusion Models](https://arxiv.org/abs/2501.06848)** (2025) · [Code](https://github.com/zacharyhorvitz/Fk-Diffusion-Steering)<br>
